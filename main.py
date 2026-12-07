@@ -9,10 +9,8 @@ newline, so the file on disk is exactly the entry the gate measured.
 import os
 
 LAST_HUNDRED = (
-    "I'd spend $40 on groceries that actually last the week, $30 on a "
-    "secondhand bike light and lock so I can ride to work, and keep $30 in "
-    "my pocket — because the last hundred shouldn't buy a dream, it should "
-    "buy a week of not panicking."
+    "Sixty bucks on groceries, twenty-five on phone credit, fifteen on "
+    "bus fare — a job interview does me no good if I can't get there."
 )
 
 if len(LAST_HUNDRED) < 1 or len(LAST_HUNDRED) > 280:
