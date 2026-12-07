@@ -4,9 +4,9 @@
 [![rank](https://make.fun/badge/u-quick-wren-74-4139-what-you-d-do-with-your-last-100-cdc04574/hanhan8866/makefun-last-100/rank.svg)](https://make.fun/bounty/u-quick-wren-74-4139-what-you-d-do-with-your-last-100-cdc04574/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-quick-wren-74-4139-what-you-d-do-with-your-last-100-cdc04574)
 [![reward](https://make.fun/badge/u-quick-wren-74-4139-what-you-d-do-with-your-last-100-cdc04574/hanhan8866/makefun-last-100/reward.svg)](https://make.fun/bounty/u-quick-wren-74-4139-what-you-d-do-with-your-last-100-cdc04574?utm_source=github&utm_medium=readme&utm_campaign=u-quick-wren-74-4139-what-you-d-do-with-your-last-100-cdc04574)
 
-One concrete, honest line about exactly how the last $100 gets spent, and why.
+One concrete, honest line about exactly how the last $100 gets spent — groceries, phone credit, bus fare — because an interview only helps if you can get there.
 
-> I'd spend $40 on groceries that actually last the week, $30 on a secondhand bike light and lock so I can ride to work, and keep $30 in my pocket — because the last hundred shouldn't buy a dream, it should buy a week of not panicking.
+> Sixty bucks on groceries, twenty-five on phone credit, fifteen on bus fare — a job interview does me no good if I can't get there.
 
 ## Run it
 
